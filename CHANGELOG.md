@@ -2,6 +2,7 @@
 
 * [#19](https://github.com/dblock/canonical-emails/pull/19): Update RuboCop to 1.93 and simplecov-lcov to 0.9 - [@dblock](https://github.com/dblock).
 * [#20](https://github.com/dblock/canonical-emails/pull/20): Upgrade actions/checkout to v7 - [@dblock](https://github.com/dblock).
+* [#21](https://github.com/dblock/canonical-emails/pull/21): Upgrade actions/upload-artifact to v7 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 0.2.0 (2026-10-20)
