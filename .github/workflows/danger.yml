@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   danger:
-    uses: numbata/danger-pr-comment/.github/workflows/danger-run.yml@58e325dd25ef3e26cdcd60c97e6ec7848a7d7fdf
+    uses: danger/danger-pr-comment/.github/workflows/danger-run.yml@645e89bcc7be89ee7e8362166110b05cbced8e59 # v0.3.0
     with:
       ruby-version: '3.4'
       bundler-cache: true
